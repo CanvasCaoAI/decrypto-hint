@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>截码战 · 关键词生成器</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script defer src="./assets/words.js"></script>
+  <script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="kicker">DECRYPTO · 中文版</span>
+      <h1>截码战 · 关键词生成器</h1>
+      <p>一次抽取 4 个关键词，适合代替实体版词卡。</p>
+    </header>
+
+    <section class="panel">
+      <div class="stats">
+        <div><b id="total"></b><small>词库容量</small></div>
+        <div><b id="left"></b><small>当前剩余</small></div>
+        <div><b id="round"></b><small>已生成组数</small></div>
+      </div>
+
+      <div class="grid" id="grid" aria-live="polite"></div>
+
+      <div class="actions">
+        <button class="primary" id="next" type="button">↻ 生成下一组</button>
+        <button id="copy" type="button">复制关键词</button>
+      </div>
+
+      <div class="options">
+        <label>
+          词语范围
+          <select id="kind">
+            <option value="all">全部词语</option>
+            <option value="basic">仅日常核心词</option>
+          </select>
+        </label>
+        <label><input id="hidecat" type="checkbox" checked> 隐藏类别</label>
+      </div>
+
+      <p class="note" id="status"></p>
+    </section>
+
+    <p class="foot">离线可用 · 不收集信息 · 无需注册</p>
+  </main>
+</body>
+</html>
