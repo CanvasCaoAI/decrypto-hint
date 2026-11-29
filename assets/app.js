@@ -42,7 +42,11 @@
     label.className = 'word';
     label.textContent = word.w;
 
-    tile.append(number, label);
+    const category = document.createElement('div');
+    category.className = 'category';
+    category.textContent = word.c;
+
+    tile.append(number, label, category);
     return tile;
   }
 
