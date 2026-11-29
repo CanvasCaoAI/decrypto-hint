@@ -152,6 +152,61 @@ button:disabled {
   margin: 12px 0 0;
 }
 
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tabs [aria-selected="true"] {
+  border-color: var(--accent);
+  background: var(--soft);
+  color: var(--accent);
+}
+
+.challenge-disc {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  place-items: center;
+  width: min(100%, 340px);
+  aspect-ratio: 1;
+  margin: 20px auto 26px;
+  border: 1px solid #fff9;
+  border-radius: 50%;
+  background:
+    repeating-radial-gradient(circle, transparent 0 3px, #ffffff36 4px, transparent 5px 9px),
+    conic-gradient(from -25deg, #e5f8fd, #b0baf1, #f7d6f2, #f9e5b7, #e4f9ed, #acc5ef, #e5f8fd);
+  box-shadow: 0 14px 28px #161e472d, inset 0 0 0 5px #ffffff60;
+}
+
+.challenge-disc::before {
+  content: "";
+  position: absolute;
+  inset: 35%;
+  border: 1px solid #ffffffb3;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--card) 0 27%, #7483a3 28% 31%, #f8faffbb 32% 57%, #67779944 59% 63%, #f8faffa0 65%);
+  box-shadow: 0 0 0 1px #55688f38;
+}
+
+.challenge-disc p {
+  z-index: 1;
+  grid-row: 2;
+  max-width: 76%;
+  margin: 0 0 4%;
+  padding: 5px 14px;
+  border-radius: 14px;
+  background: #f9fbffeb;
+  color: #172444;
+  font-size: clamp(16px, 4.8vw, 25px);
+  font-weight: 750;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
 .foot {
   text-align: center;
   font-size: 12px;
